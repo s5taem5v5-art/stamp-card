@@ -3033,6 +3033,77 @@ button.ear-chip{cursor:pointer}
 .vo-kbtn{margin-top:8px;min-height:50px;padding:0 20px;font-size:1rem;background:linear-gradient(180deg,#fff2bf,#e7c66a)!important;color:#3a2806!important;box-shadow:0 5px 0 #9a7524,0 10px 24px rgba(242,201,76,.35)!important;animation:voBob 2s ease-in-out infinite}
 .vo-card.king{background:radial-gradient(120% 140% at 0% 0%,rgba(242,201,76,.38),transparent 55%),linear-gradient(135deg,rgba(124,77,255,.24),rgba(255,180,60,.16))!important;border-color:rgba(242,201,76,.6)}
 
+
+/* ===== student password ===== */
+.spc{padding:0}
+.spc>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:12px 16px;font-size:.92rem}
+.spc>summary::-webkit-details-marker{display:none}
+.spc>summary::after{content:"›";margin-left:4px;opacity:.6;transition:transform .2s}
+.spc[open]>summary::after{transform:rotate(90deg)}
+.spc .sp-ico{font-size:1.2rem}
+.spc .sp-st{margin-left:auto;font-size:.75rem;font-weight:800;padding:2px 10px;border-radius:999px;background:rgba(127,127,127,.18)}
+.spc .sp-st.on{background:#2fbf71;color:#fff}
+.spc .sp-body{display:flex;flex-direction:column;gap:8px;padding:0 16px 14px}
+.spc input.sp-in{width:100%;box-sizing:border-box;font-size:1rem;padding:10px 12px;letter-spacing:.05em;text-align:left}
+.spc .sp-eye{align-self:flex-end}
+.spc .sp-go{width:100%}
+.spc .sp-off{align-self:center}
+.spc .sp-msg:empty{display:none}
+.spc .sp-msg{color:#e0526b;font-weight:700}
+.spc.t{padding:12px 16px;display:flex;flex-direction:column;gap:8px}
+.spc .sp-trow{display:flex;align-items:center;gap:8px;font-size:.92rem}
+.login .login-pass{margin-top:8px}
+.login #login-pass{font-size:1.2rem;letter-spacing:.08em}
+
+
+/* ===== 月謝 ===== */
+.seg:has(#v-fee){grid-template-columns:repeat(5,1fr)}
+.seg:has(#v-fee) .segb{font-size:.72rem;padding:9px 2px;gap:3px}
+.seg:has(#v-fee) .segb .cnt{padding:0 5px}
+.fee-top{display:flex;flex-direction:column;gap:10px;padding:12px 14px}
+.fee-nav{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.fee-ttl{display:flex;align-items:baseline;gap:6px}
+.fee-ttl small{color:var(--muted);font-weight:800}
+.fee-ttl b{font-family:var(--display);font-weight:400;font-size:1.9rem;line-height:1}
+.fee-ttl b span{font-size:1rem;margin-left:2px}
+.fee-ttl em{font-style:normal;font-size:.7rem;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
+.fee-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.fee-sum .fs{display:flex;align-items:baseline;justify-content:center;gap:6px;padding:8px 4px;border-radius:12px;font-size:.8rem;font-weight:800;background:rgba(255,255,255,.05);border:1.5px solid var(--line)}
+.fee-sum .fs b{font-size:1.25rem}
+.fee-sum .fs.paid{color:#3ddc97;border-color:rgba(61,220,151,.45)}
+.fee-sum .fs.due{color:#ff6b86;border-color:rgba(255,107,134,.45)}
+.fee-sum .fs.skip{color:var(--muted)}
+.fee-flt{display:flex;gap:6px}
+.fee-flt .chip{font:inherit;font-size:.78rem;font-weight:800;padding:6px 12px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--muted);cursor:pointer}
+.fee-flt .chip.on{background:var(--panel);color:var(--ink);border-color:var(--ink)}
+.fee-hint{margin:0;font-size:.74rem}
+.fee-row{grid-template-columns:auto 1fr auto !important;align-items:center}
+.fee-row .nmw{min-width:0}
+.fee-due{color:#ff6b86;font-weight:800;font-size:.74rem;white-space:normal}
+.fee-ok{color:#3ddc97;font-weight:800;font-size:.72rem}
+.fee-b{font:inherit;font-weight:900;font-size:.9rem;min-width:74px;padding:11px 8px;border-radius:12px;cursor:pointer;border:2px solid;transition:transform .08s}
+.fee-b:active{transform:scale(.94)}
+.fee-b.due{color:#ff6b86;border-color:#ff6b86;background:rgba(255,107,134,.08)}
+.fee-b.paid{color:#062b1b;border-color:#3ddc97;background:#3ddc97}
+.fee-b.skip{color:var(--muted);border-color:var(--line);background:rgba(255,255,255,.06)}
+.fee-b.pre{color:var(--muted);border-color:var(--line);border-style:dashed;background:transparent}
+.fee-set summary{cursor:pointer}
+.fee-from{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.fee-from input[type=month]{width:auto;flex:1;min-width:160px}
+.fee-card{display:flex;flex-direction:column;gap:10px}
+.fee-due-l{margin:0;font-weight:800;font-size:.9rem}
+.fee-due-l.bad{color:#ff6b86}.fee-due-l.ok{color:#3ddc97}
+.fee-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px}
+.fee-m{font:inherit;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 2px 8px;border-radius:12px;border:2px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);cursor:pointer}
+.fee-m small{font-size:.6rem;color:var(--muted);line-height:1.1}
+.fee-m b{font-size:.95rem}
+.fee-m span{font-size:.72rem;font-weight:900}
+.fee-m.paid{border-color:#3ddc97;background:rgba(61,220,151,.16)}.fee-m.paid span{color:#3ddc97}
+.fee-m.due{border-color:#ff6b86;background:rgba(255,107,134,.1)}.fee-m.due span{color:#ff6b86}
+.fee-m.skip span,.fee-m.pre span,.fee-m.future span{color:var(--muted)}
+.fee-m.pre,.fee-m.future{border-style:dashed;opacity:.75}
+.fee-m.now{box-shadow:0 0 0 2px var(--ink) inset}
+
 </style>
 </head>
 <body>
@@ -7808,6 +7879,68 @@ function tVoCur(c, act){
   return s;
 }
 
+/* ================= student password (optional): only asked when signing in with the number =================
+   a device that is already signed in stays signed in; the teacher can take a forgotten password off */
+const spMsg = r => r && r.err==="locked" ? `まちがいが多いので、${Math.max(1,Math.ceil((r.wait||300)/60))}分まってからためしてね。`
+  : r && r.err==="bad_pass" ? "パスワードがちがうよ。" : r && r.err==="bad_new" ? "パスワードは4〜32文字にしてね。" : "";
+function spInput(id, ph){ const i=el("input","keep sp-in"); i.id=id; i.type="password"; i.autocomplete="off"; i.maxLength=32; i.placeholder=ph; return i; }
+function spEye(...ins){ const b=el("button","link small sp-eye","👁 見る"); b.type="button";
+  b.onclick=()=>{ const show=ins[0].type==="password"; ins.forEach(i=>i.type=show?"text":"password"); b.textContent=show?"🙈 かくす":"👁 見る"; }; return b; }
+
+// the card on the student page
+function spCard(){
+  const d=el("details","card spc"); d.id="pass-card"; d.open=!!Stu.spOpen; d.addEventListener("toggle",()=>{ Stu.spOpen=d.open; });
+  const st=Stu.sp, on=st&&st.on;
+  const sm=el("summary"); sm.append(el("span","sp-ico","🔒"), el("b",null,"ログインのパスワード"), el("span","sp-st"+(on?" on":""), !st?"…":on?"あり":"なし")); d.append(sm);
+  const body=el("div","sp-body"); d.append(body);
+  if(!st){ body.append(el("p","rw-note","読み込み中…")); spLoad(); return d; }
+  if(!st.can){ body.append(el("p","rw-note","番号が登録されていないので、パスワードはつけられません。")); return d; }
+  const msg=el("p","rw-note sp-msg");
+  if(!on){
+    body.append(el("p","rw-note","パスワードをつけると、番号でログインするときにパスワードも必要になるよ。ほかの人が番号だけで入れなくなります。（いま使っているこのスマホは、そのまま入れます）"));
+    const n1=spInput("sp-new","新しいパスワード（4文字以上）"), n2=spInput("sp-new2","もう一度");
+    const b=el("button","press sp-go","🔒 パスワードをつける"); b.id="sp-set"; b.type="button";
+    b.onclick=async()=>{ if(n1.value.length<4){ msg.textContent="パスワードは4文字以上にしてね。"; return; } if(n1.value!==n2.value){ msg.textContent="2回目がちがうよ。もう一度入れてね。"; return; }
+      b.disabled=true; try{ const r=await rpc("mc_s_pass_set",{sk:SK, p_old:null, p_new:n1.value});
+        if(!r.ok){ msg.textContent=spMsg(r); b.disabled=false; return; }
+        Stu.sp={can:true,on:true}; toast("パスワードをつけたよ！わすれないでね"); spRedraw(); }
+      catch(e){ msg.textContent="できませんでした。電波のいいところでもう一度ためしてね。"; b.disabled=false; } };
+    body.append(n1, n2, spEye(n1,n2), b, msg);
+  } else {
+    body.append(el("p","rw-note","番号でログインするときに、パスワードが必要です。わすれたら先生に言ってね（先生がはずせます）。"));
+    const cur=spInput("sp-cur","いまのパスワード"), n1=spInput("sp-new","新しいパスワード（4文字以上）"), n2=spInput("sp-new2","もう一度");
+    const ch=el("button","press sp-go","パスワードをかえる"); ch.id="sp-change"; ch.type="button";
+    const off=el("button","link small sp-off","パスワードをはずす"); off.id="sp-off"; off.type="button";
+    const go=async(btn, pnew)=>{ if(!cur.value){ msg.textContent="いまのパスワードを入れてね。"; cur.focus(); return; }
+      btn.disabled=true; try{ const r=await rpc("mc_s_pass_set",{sk:SK, p_old:cur.value, p_new:pnew});
+        if(!r.ok){ msg.textContent=spMsg(r); btn.disabled=false; return; }
+        Stu.sp={can:true,on:!!r.on}; toast(r.on?"パスワードをかえたよ！":"パスワードをはずしたよ"); spRedraw(); }
+      catch(e){ msg.textContent="できませんでした。電波のいいところでもう一度ためしてね。"; btn.disabled=false; } };
+    ch.onclick=()=>{ if(n1.value.length<4){ msg.textContent="新しいパスワードは4文字以上にしてね。"; return; } if(n1.value!==n2.value){ msg.textContent="2回目がちがうよ。もう一度入れてね。"; return; } go(ch, n1.value); };
+    off.onclick=()=>{ if(!off.dataset.ok){ off.dataset.ok="1"; off.textContent="ほんとにはずす？"; return; } go(off, null); };
+    body.append(cur, n1, n2, spEye(cur,n1,n2), ch, off, msg);
+  }
+  return d;
+}
+async function spLoad(){ if(Stu.spBusy) return; Stu.spBusy=true; try{ Stu.sp=await rpc("mc_s_pass",{sk:SK}); }catch(e){ return; } finally{ Stu.spBusy=false; } spRedraw(); }
+function spRedraw(){ const old=document.getElementById("pass-card"); if(old) old.replaceWith(spCard()); }
+
+// teacher: password status of a student, and taking it off
+function tSpass(s){
+  const sec=el("section","card spc t"); sec.id="t-pass";
+  const on=(T.spass||[]).includes(pkOf(s));
+  const row=el("div","sp-trow"); row.append(el("span","sp-ico","🔒"), el("b",null,"ログインのパスワード"), el("span","sp-st"+(on?" on":""), on?"あり":"なし"));
+  sec.append(row);
+  if(on){ sec.append(el("p","rw-note","生徒が自分でつけたパスワードです。わすれたときは、はずすと番号だけで入れるようになります（本人がまたつけられます）。"));
+    const b=el("button","btn small warn","パスワードをはずす"); b.id="t-pass-off"; b.type="button";
+    b.onclick=async()=>{ if(!b.dataset.ok){ b.dataset.ok="1"; b.textContent="ほんとにはずす？"; return; } b.disabled=true;
+      try{ await rpc("mc_t_spass_clear",{tk:TK, sid:s.id}); T.spass=(T.spass||[]).filter(k=>k!==pkOf(s)); toast("パスワードをはずしました"); tRender(); }
+      catch(e){ b.disabled=false; toast("できませんでした（"+e.message+"）"); } };
+    sec.append(b); }
+  else sec.append(el("p","rw-note","パスワードは生徒が自分のページの「🔒 ログインのパスワード」からつけられます。"));
+  return sec;
+}
+
 // something is being watched / typed / sent -> don't redraw
 function busyNow(){ if(busyTyping() || window.__gEditing || document.querySelector(".pf-flip.is-back")) return true;
   if([...document.querySelectorAll("video,audio")].some(m=>!m.paused)) return true;
@@ -7877,21 +8010,26 @@ function stuRankCheck(){
   const gk="mc_g_"+SK, gs=lsGet(gk);
   if(gOk(g)){ if(!shown && gs!==null && gs!=="" && g>+gs && r===+(lsGet(k)||0) && !window.__party) toast("🎉 "+(C?C.ico+C.jp+"が ":"")+gLabel(g)+" に上がったよ！"); lsSet(gk,String(g)); }
 }
-function stuLogout(msg){ SK=null; lsSet("mc_sk",""); lsSet("mc_sks",""); Stu.keys=[]; Stu.sib={}; Stu.info=null; Stu.stamps=[]; Stu.assign=[]; stuLogin(msg); }
+function stuLogout(msg){ Stu.sp=null; SK=null; lsSet("mc_sk",""); lsSet("mc_sks",""); Stu.keys=[]; Stu.sib={}; Stu.info=null; Stu.stamps=[]; Stu.assign=[]; stuLogin(msg); }
 function stuLogin(msg){
   document.getElementById("h1").textContent="おんがくスタンプ"; document.title="おんがくスタンプ"; setNote("");
   const app=document.getElementById("app"); app.innerHTML="";
   const box=el("section","card login"); box.style.setProperty("--pc","var(--p0)");
   box.innerHTML=`<div class="login-ico">${stampSVG("note")}</div><h2>ようこそ！</h2><p class="rw-note">カードに書いてある<b>番号</b>を入れてね</p>
-    <form id="login-form"><input id="login-num" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="例：12"><button type="submit" class="press" id="login-btn">はじめる</button></form><p class="rw-note" id="login-msg"></p>`;
+    <form id="login-form"><input id="login-num" inputmode="numeric" autocomplete="off" maxlength="12" placeholder="例：12"><input id="login-pass" type="password" autocomplete="off" maxlength="32" placeholder="パスワード" hidden><button type="submit" class="press" id="login-btn">はじめる</button></form><p class="rw-note" id="login-msg"></p>`;
   if(msg) box.querySelector("#login-msg").textContent=msg;
-  const f=box.querySelector("form"), inp=box.querySelector("input"), btn=box.querySelector("#login-btn");
+  const f=box.querySelector("form"), inp=box.querySelector("#login-num"), pw=box.querySelector("#login-pass"), btn=box.querySelector("#login-btn"), lm=box.querySelector("#login-msg");
+  inp.oninput=()=>{ if(!pw.hidden){ pw.hidden=true; pw.value=""; lm.textContent=""; } };   // another number -> ask again
   f.onsubmit=async e=>{ e.preventDefault(); const n=inp.value.trim(); if(!n){ inp.focus(); return; }
-    btn.disabled=true; box.querySelector("#login-msg").textContent="さがしています…";
-    try{ const r=await rpc("mc_s_login",{p_num:n});
-      if(!r||!r.ok){ box.querySelector("#login-msg").textContent="その番号は見つかりませんでした。先生に確認してね。"; btn.disabled=false; return; }
+    if(!pw.hidden && !pw.value){ lm.textContent="パスワードを入れてね。"; pw.focus(); return; }
+    btn.disabled=true; lm.textContent="さがしています…";
+    try{ const r=await rpc("mc_s_login", pw.hidden ? {p_num:n} : {p_num:n, p_pass:pw.value});
+      if(r && r.need_pass){ const first=pw.hidden; pw.hidden=false; btn.disabled=false;
+        lm.textContent = first ? "🔒 パスワードをつけているね。パスワードを入れてね。" : r.err==="locked" ? spMsg(r) : "パスワードがちがうよ。わすれたら先生に言ってね。";
+        pw.value=""; setTimeout(()=>{ try{ pw.focus(); }catch(e){} },50); return; }
+      if(!r||!r.ok){ lm.textContent="その番号は見つかりませんでした。先生に確認してね。"; btn.disabled=false; return; }
       SK=r.sk; lsSet("mc_sk",SK); Stu.keys=Array.isArray(r.keys)&&r.keys.length?r.keys:[{sk:r.sk,course:null}]; lsSet("mc_sks",JSON.stringify(Stu.keys)); SFX.unlock(); stuStart(); }
-    catch(err){ box.querySelector("#login-msg").textContent="つながりません。電波のいいところでもう一度ためしてね。"; btn.disabled=false; } };
+    catch(err){ lm.textContent="つながりません。電波のいいところでもう一度ためしてね。"; btn.disabled=false; } };
   app.append(box); setTimeout(()=>{ try{ inp.focus(); }catch(e){} },100);
 }
 let stuTimer=null;
@@ -7921,6 +8059,7 @@ function stuRender(){
   app.append(gachaCard());
   app.append(shareCard());
   app.append(pushCard());
+  app.append(spCard());
   if(ok.length){ const n=el("div","notice big okn"); n.id="ok-notice"; n.innerHTML=`<span class="dot"></span><span>先生から OK が ${ok.length}こ 出たよ！スタンプを押そう！</span>`; app.append(n); }
   const who=el("div","who"); who.append(el("h2",null,"♪ "+(Stu.info.course?courseTag(Stu.info.course)+"の":"")+"スタンプカード"));
   const eb=el("button","edit-btn","デザイン"); eb.id="style-btn"; eb.onclick=()=>{ Stu.styling=true; Stu.draft={stamp_p:Stu.info.stamp_p, color:Stu.info.color|0}; stuRender(); };
@@ -8131,8 +8270,8 @@ const T = { view:lsGet("mc_view")||"review", students:[], tasks:[], review:[], q
 const nmC = s => s.name+(s.course&&COURSES[s.course]?" "+COURSES[s.course].ico:"");
 const stuName = sid => { const s=T.students.find(x=>x.id===sid); return s ? (s.num!=null?"No."+s.num+" ":"")+nmC(s) : "（削除された生徒）"; };
 async function tRefresh(force){
-  try{ const [st, tk, hon, vo]=await Promise.all([rpc("mc_t_state",{tk:TK}), rpc("mc_t_tasks",{tk:TK}), rpc("mc_t_honors",{tk:TK}).catch(()=>null), rpc("mc_t_vo",{tk:TK}).catch(()=>undefined)]);
-    if(hon && typeof hon==="object") T.honors=hon; if(Array.isArray(vo)) T.vo=vo; T.students=st.students||[]; if(st.today) T.today=st.today; T.tasks=tk.tasks||[]; T.review=tk.review||[];
+  try{ const [st, tk, hon, vo, sp, fee]=await Promise.all([rpc("mc_t_state",{tk:TK}), rpc("mc_t_tasks",{tk:TK}), rpc("mc_t_honors",{tk:TK}).catch(()=>null), rpc("mc_t_vo",{tk:TK}).catch(()=>undefined), rpc("mc_t_spass",{tk:TK}).catch(()=>null), rpc("mc_t_fees",{tk:TK}).catch(()=>null)]);
+    if(hon && typeof hon==="object") T.honors=hon; if(Array.isArray(vo)) T.vo=vo; if(Array.isArray(sp)) T.spass=sp; if(fee && fee.now) T.fee=fee; T.students=st.students||[]; if(st.today) T.today=st.today; T.tasks=tk.tasks||[]; T.review=tk.review||[];
     setNote("先生用ページ ・ このリンクは生徒に渡さないでね"); if(force || (!window.__party && !busyNow())) tRender(); }
   catch(e){ if(e.message==="bad_key"){ lsSet("mc_tk",""); tLock("もう一度パスワードを入れてください。"); return; } setNote("つながりません。電波のいいところで開き直してください。"); }
 }
@@ -8148,12 +8287,13 @@ function tRender(){
   const app=document.getElementById("app"); app.innerHTML="";
   document.getElementById("h1").textContent="NACHA"; { const d=new Date(); document.getElementById("today").textContent=`先生用 ・ ${d.getMonth()+1}月${d.getDate()}日（${"日月火水木金土"[d.getDay()]}）`; }
   const seg=el("div","seg"); seg.setAttribute("role","tablist");
-  [["review","提出チェック"],["tasks","課題"],["students","生徒"],["voice","🎤ものまね"]].forEach(([k,l])=>{ const b=el("button","segb"); b.id="v-"+k; b.setAttribute("role","tab"); b.setAttribute("aria-selected",T.view===k);
-    b.textContent=l; if(k==="review" && T.review.length) b.append(el("span","cnt",String(T.review.length))); b.onclick=()=>tGo(k); seg.append(b); });
+  [["review","提出チェック"],["tasks","課題"],["students","生徒"],["voice","🎤ものまね"],["fee","💴月謝"]].forEach(([k,l])=>{ const b=el("button","segb"); b.id="v-"+k; b.setAttribute("role","tab"); b.setAttribute("aria-selected",T.view===k);
+    b.textContent=l; if(k==="review" && T.review.length) b.append(el("span","cnt",String(T.review.length))); if(k==="fee"){ const n=feeDueCount(); if(n) b.append(el("span","cnt",String(n))); } b.onclick=()=>tGo(k); seg.append(b); });
   app.append(seg);
   if(T.view==="review") return tReview(app);
   if(T.view==="tasks") return T.task ? tTask(app) : tTasks(app);
   if(T.view==="voice") return tVoice(app);
+  if(T.view==="fee") return tFee(app);
   return T.sel ? tStudent(app) : tStudents(app);
 }
 /* ---- review ---- */
@@ -8470,6 +8610,8 @@ function tStudent(app){
       else { const d=el("button","btn small","取消"); d.dataset.del=x.id; d.onclick=()=>{ T.confirmDel=x.id; tRender(); }; li.append(d); }
       ul.append(li); });
     hs.append(ul); app.append(hs); }
+  app.append(tFeeCard(s));
+  if(s.num!=null) app.append(tSpass(s));
   // settings
   const st=el("details","sec"); st.id="settings"; st.innerHTML="<summary>設定（番号・名前・ランク・ごほうび）</summary>";
   const f=el("form"); f.innerHTML=`<div class="row2 r12"><label>番号<input id="s-num" maxlength="12" inputmode="numeric"></label><label>名前<input id="s-name" maxlength="20"></label></div>
@@ -8751,6 +8893,114 @@ function tLock(msg){
     try{ await rpc("mc_t_state",{tk:k}); enter(k); }
     catch(err){ out.textContent = err.message==="bad_key" ? "先生用リンクがちがいます。" : "つながりません。電波のいいところでもう一度。"; } };
   app.append(box); setTimeout(()=>{ try{ box.querySelector("#pass-in").focus(); }catch(e){} },300);
+}
+
+
+/* ================= 月謝 check (teacher only): each month per person is 済 (paid), 休 (no lesson that month) or まだ =================
+   "まだ" months are counted from the start month (the usual one, or the month the student was added, or one set per student) up to this month */
+function ymAdd(ym, d){ let [y, m] = ym.split("-").map(Number); m += d; y += Math.floor((m - 1) / 12); m = ((m - 1) % 12 + 12) % 12 + 1; return y + "-" + String(m).padStart(2, "0"); }
+function ymJp(ym){ return (+ym.slice(5)) + "月"; }
+function ymJpY(ym){ return ym.slice(0, 4) + "年" + (+ym.slice(5)) + "月"; }
+function feeNext(st){ return st === "paid" ? "skip" : st === "skip" ? undefined : "paid"; }
+function feeP(pk){ const f = T.fee || {}; let p = (f.people || []).find(x => x.pk === pk);
+  if(!p){ p = { pk, from: f.from || f.now, marks: {} }; if(T.fee){ T.fee.people = T.fee.people || []; T.fee.people.push(p); } }
+  if(!p.marks || Array.isArray(p.marks)) p.marks = {}; return p; }
+function feeDue(p){ const now = T.fee && T.fee.now, out = []; if(!now || !p.from) return out;
+  for(let ym = p.from, i = 0; ym <= now && i < 240; ym = ymAdd(ym, 1), i++) if(!p.marks[ym]) out.push(ym); return out; }
+function feePeople(){ const g = new Map(); (T.students || []).forEach(s => { const k = pkOf(s); if(!g.has(k)) g.set(k, []); g.get(k).push(s); });
+  const co = c => { const i = COURSE_KEYS.indexOf(c); return i < 0 ? 9 : i; };
+  return [...g.entries()].map(([pk, list]) => { list.sort((x, y) => co(x.course) - co(y.course)); return { pk, s: list[0], g: list }; }).sort((a, b) => numSort(a.s, b.s)); }
+function feeDueCount(){ return T.fee ? feePeople().filter(x => feeDue(feeP(x.pk)).length).length : 0; }
+function feeDueTxt(due){ return due.length ? "まだ：" + (due.length > 6 ? due.slice(0, 5).map(ymJp).join("・") + ` ほか${due.length - 5}か月` : due.map(ymJp).join("・")) : ""; }
+
+// tap: まだ → 済 → 休 → まだ. shown at once, put back if it could not be saved
+async function feeTap(pk, ym, redraw){
+  const p = feeP(pk), old = p.marks[ym], nx = feeNext(old);
+  if(nx) p.marks[ym] = nx; else delete p.marks[ym]; redraw(); feeBadge();
+  try{ await rpc("mc_t_fee_set", { tk: TK, p_pk: pk, p_ym: ym, p_st: nx || null }); if(nx === "paid") try{ SFX.ping(); }catch(e){} }
+  catch(e){ if(old) p.marks[ym] = old; else delete p.marks[ym]; redraw(); feeBadge(); toast("保存できませんでした（" + e.message + "）"); }
+}
+function feeBadge(){ const t = document.getElementById("v-fee"); if(!t) return; const n = feeDueCount(); let c = t.querySelector(".cnt");
+  if(!n){ if(c) c.remove(); return; } if(!c){ c = el("span", "cnt"); t.append(c); } c.textContent = String(n); }
+function feeBtn(st, pre){ const b = el("button", "fee-b " + (st || "due") + (pre && !st ? " pre" : ""), st === "paid" ? "✓ 済" : st === "skip" ? "休" : pre ? "—" : "まだ"); b.type = "button"; return b; }
+
+// the 月謝 tab
+function tFee(app){
+  if(!T.fee){ app.append(el("div", "empty", "月謝の記録を読み込めませんでした。電波のいいところで開き直してね。")); return; }
+  const now = T.fee.now; if(!T.feeYM) T.feeYM = now;
+  const top = el("section", "card fee-top");
+  const nav = el("div", "fee-nav"); const pv = el("button", "mbtn", "‹"), nx = el("button", "mbtn", "›"); pv.id = "fee-prev"; nx.id = "fee-next";
+  pv.setAttribute("aria-label", "前の月"); nx.setAttribute("aria-label", "次の月");
+  const ttl = el("div", "fee-ttl"); nav.append(pv, ttl, nx); top.append(nav);
+  const sum = el("div", "fee-sum"); top.append(sum);
+  const flt = el("div", "fee-flt"); const fa = el("button", "chip", "全員"), fd = el("button", "chip", "まだの人だけ"); fa.id = "fee-all"; fd.id = "fee-only";
+  flt.append(fa, fd); top.append(flt, el("p", "rw-note fee-hint", "ボタンをタップするたびに「まだ → ✓済 → 休」と変わります。休＝その月はお休み（月謝なし）。"));
+  app.append(top);
+  const list = el("div", "list fee-list"); list.id = "fee-list"; app.append(list);
+  const draw = () => {
+    const ym = T.feeYM;
+    ttl.innerHTML = `<small>${ym.slice(0, 4)}</small><b>${+ym.slice(5)}<span>月</span></b>${ym === now ? "<em>今月</em>" : ""}`;
+    nx.disabled = ym >= ymAdd(now, 1);
+    const ppl = feePeople(); let nP = 0, nD = 0, nS = 0;
+    ppl.forEach(x => { const p = feeP(x.pk), st = p.marks[ym]; if(st === "paid") nP++; else if(st === "skip") nS++; else if(ym >= p.from) nD++; });
+    sum.innerHTML = `<span class="fs paid">✓ 済 <b>${nP}</b></span><span class="fs due">まだ <b>${nD}</b></span><span class="fs skip">休 <b>${nS}</b></span>`;
+    fa.classList.toggle("on", !T.feeOnly); fd.classList.toggle("on", !!T.feeOnly);
+    list.innerHTML = "";
+    if(!ppl.length){ list.append(el("div", "empty", "まだ生徒がいません")); return; }
+    let shown = 0;
+    ppl.forEach(x => { const p = feeP(x.pk), due = feeDue(p), st = p.marks[ym], pre = ym < p.from;
+      if(T.feeOnly && !due.length) return; shown++;
+      const r = el("div", "srow static fee-row" + (due.length ? " has-due" : "")); r.dataset.pk = x.pk;
+      const nb = el("span", "no", x.s.num != null ? "No." + x.s.num : "番号なし"); if(x.s.num == null) nb.classList.add("none");
+      const nw = el("span", "nmw"); nw.append(el("span", "nm", x.s.name));
+      const sub = el("span", "nsub"); x.g.forEach(c => { if(c.course && COURSES[c.course]) sub.append(el("span", "cc cc-" + c.course, courseTag(c.course))); });
+      if(due.length) sub.append(el("span", "fee-due", feeDueTxt(due))); else sub.append(el("span", "fee-ok", "未払いなし"));
+      nw.append(sub);
+      const b = feeBtn(st, pre); b.dataset.pk = x.pk; b.onclick = () => feeTap(x.pk, ym, draw);
+      r.append(nb, nw, b); list.append(r); });
+    if(!shown) list.append(el("div", "empty", "まだの人はいません 🎉"));
+  };
+  pv.onclick = () => { T.feeYM = ymAdd(T.feeYM, -1); draw(); }; nx.onclick = () => { T.feeYM = ymAdd(T.feeYM, 1); draw(); };
+  fa.onclick = () => { T.feeOnly = false; draw(); }; fd.onclick = () => { T.feeOnly = true; draw(); };
+  draw();
+  // the usual start month
+  const st = el("details", "sec fee-set"); st.id = "fee-from-set";
+  st.innerHTML = `<summary>記録をはじめる月：${ymJpY(T.fee.from || now)}</summary>`;
+  const f = el("div", "fee-from"); const inp = el("input"); inp.type = "month"; inp.id = "fee-gfrom"; inp.value = T.fee.from || now; inp.max = now;
+  const sv = el("button", "btn small", "保存"); sv.id = "fee-gfrom-save";
+  sv.onclick = async () => { if(!/^\d{4}-\d{2}$/.test(inp.value)){ toast("月を選んでね"); return; } sv.disabled = true;
+    try{ await rpc("mc_t_fee_gfrom", { tk: TK, p_ym: inp.value }); T.fee = await rpc("mc_t_fees", { tk: TK }); toast("保存しました"); tRender(); }
+    catch(e){ sv.disabled = false; toast("保存できませんでした（" + e.message + "）"); } };
+  f.append(inp, sv); st.append(el("p", "rw-note", "この月から「まだ」を数えます。これより前の月は数えません。あとから入った生徒は、入った月から数えます（生徒ごとに変えることもできます）。"), f);
+  app.append(st);
+}
+
+// on the student's page: the last 12 months and next month, and the start month for this student
+function tFeeCard(s){
+  const sec = el("section", "card fee-card"); sec.id = "fee-card";
+  sec.append(el("h3", "sech", "💴 月謝"));
+  if(!T.fee){ sec.append(el("p", "rw-note", "月謝の記録を読み込めませんでした。")); return sec; }
+  const pk = pkOf(s), now = T.fee.now, info = el("p", "fee-due-l"), grid = el("div", "fee-grid"); sec.append(info, grid);
+  const draw = () => { const p = feeP(pk), due = feeDue(p);
+    info.className = "fee-due-l" + (due.length ? " bad" : " ok"); info.textContent = due.length ? feeDueTxt(due) : "✓ 未払いはありません";
+    grid.innerHTML = "";
+    for(let i = -11; i <= 1; i++){ const ym = ymAdd(now, i), stt = p.marks[ym], pre = ym < p.from;
+      const c = el("button", "fee-m " + (stt || (pre ? "pre" : ym > now ? "future" : "due")) + (ym === now ? " now" : "")); c.type = "button"; c.dataset.ym = ym;
+      c.append(el("small", null, (i === -11 || ym.endsWith("-01")) ? ym.slice(0, 4) : " "), el("b", null, ymJp(ym)),
+        el("span", null, stt === "paid" ? "✓済" : stt === "skip" ? "休" : pre || ym > now ? "—" : "まだ"));
+      c.onclick = () => feeTap(pk, ym, draw); grid.append(c); } };
+  draw();
+  const p = feeP(pk), own = !!p.own;
+  const d = el("details", "fee-set"); d.innerHTML = `<summary>この生徒の記録をはじめる月：${ymJpY(p.from || now)}${own ? "（この生徒だけ）" : ""}</summary>`;
+  const f = el("div", "fee-from"); const inp = el("input"); inp.type = "month"; inp.id = "fee-sfrom"; inp.value = p.from || now; inp.max = ymAdd(now, 1);
+  const sv = el("button", "btn small", "保存"); sv.id = "fee-sfrom-save";
+  const save = async v => { try{ await rpc("mc_t_fee_from", { tk: TK, p_pk: pk, p_ym: v }); T.fee = await rpc("mc_t_fees", { tk: TK }); toast("保存しました"); tRender(); }
+    catch(e){ toast("保存できませんでした（" + e.message + "）"); } };
+  sv.onclick = () => { if(!/^\d{4}-\d{2}$/.test(inp.value)){ toast("月を選んでね"); return; } sv.disabled = true; save(inp.value); };
+  f.append(inp, sv);
+  if(own){ const rs = el("button", "link small", "ふつうに戻す"); rs.id = "fee-sfrom-reset"; rs.onclick = () => { rs.disabled = true; save(null); }; f.append(rs); }
+  d.append(f); sec.append(d);
+  return sec;
 }
 
 </script>
